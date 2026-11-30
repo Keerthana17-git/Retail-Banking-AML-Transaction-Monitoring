@@ -1,4 +1,19 @@
-# CBA Retail Banking & AML Transaction Monitoring System
+## My Contribution
+
+This was a collaborative team project developed as part of the CBA apprenticeship.
+
+My role: Backend Developer
+
+- Developed REST APIs using Node.js and Express.js.
+- Implemented JWT-based authentication and authorization middleware.
+- Worked on MongoDB database models using Mongoose.
+- Developed service-layer functionality for customers, accounts and transactions.
+- Tested API endpoints using Postman.
+
+## Original Repository
+
+This repository is forked from:
+https://github.com/ayshairam/Retail-Banking-AML-Transaction-Monitoring# CBA Retail Banking & AML Transaction Monitoring System
 
 A full-stack banking application with a configurable, explainable Anti-Money-Laundering (AML)
 transaction monitoring engine. Customers can manage accounts and transact; bank employees and
